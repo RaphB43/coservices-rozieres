@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COSERVICE ROZIERES | Électricité & Dépannage à Rodez</title>
+  <meta name="description" content="COSERVICE ROZIERES à Rodez et en Aveyron. Travaux électriques, dépannage rapide, mise en conformité et maintenance. Tél : 06 80 06 03 24." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            ink: '#0f172a',
+            brand: '#0284c7',
+            brandHover: '#0369a1',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .hero-co {
+      background-image: linear-gradient(115deg, rgba(15, 23, 42, 0.92) 0%, rgba(2, 132, 199, 0.72) 100%),
+                        url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .reveal { opacity: 0; transform: translateY(20px); transition: all 0.65s ease-out; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+  </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased">
+
+  <!-- Header -->
+  <header id="top" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-20">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-brand text-white flex items-center justify-center shadow-md">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="font-display font-extrabold text-lg sm:text-xl text-ink block">COSERVICE <span class="text-brand">ROZIERES</span></span>
+          <span class="text-[11px] uppercase tracking-widest text-slate-500 block">Électricité • Rodez</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#services" class="hover:text-brand transition-colors">Services</a>
+        <a href="#devis" class="hover:text-brand transition-colors">Contact &amp; Devis</a>
+      </nav>
+
+      <a href="tel:0680060324" class="inline-flex items-center gap-2 bg-brand hover:bg-brandHover text-white font-bold text-sm px-5 py-2.5 rounded-xl transition-all">
+        <span>06 80 06 03 24</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-co text-white py-24 sm:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 border border-white/25 text-sky-100 text-xs sm:text-sm font-semibold mb-6">
+          <span>Rodez &amp; Alentours • Particuliers &amp; Professionnels</span>
+        </div>
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.1] mb-6">
+          Dépannage et travaux d'<span class="text-sky-300">électricité</span> à Rodez
+        </h1>
+        <p class="text-lg text-sky-50 leading-relaxed mb-10 max-w-2xl">
+          COSERVICE ROZIERES intervient rapidement pour vos installations, mises en conformité, maintenances et dépannages électriques en Aveyron.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#devis" class="inline-flex items-center justify-center bg-white text-ink hover:bg-sky-50 font-bold px-7 py-4 rounded-xl shadow-lg transition-all">
+            Demander un devis
+          </a>
+          <a href="tel:0680060324" class="inline-flex items-center justify-center bg-white/15 hover:bg-white/25 border border-white/30 text-white font-semibold px-7 py-4 rounded-xl transition-all">
+            Appeler : 06 80 06 03 24
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 sm:py-24 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+        <span class="text-brand font-bold text-sm uppercase tracking-widest">Nos interventions</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ink mt-2">
+          Un service électrique réactif et professionnel
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="reveal bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 class="font-display font-bold text-xl text-ink mb-2">Dépannage rapide</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Diagnostic et réparation de pannes électriques, coupures de courant, prises ou éclairages défectueux.</p>
+        </div>
+        <div class="reveal bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 class="font-display font-bold text-xl text-ink mb-2">Installation &amp; Mise aux normes</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Tableaux électriques, remplacement d'appareillages, rénovation de circuits et sécurisation.</p>
+        </div>
+        <div class="reveal bg-white p-7 rounded-2xl border border-slate-200 shadow-sm">
+          <h3 class="font-display font-bold text-xl text-ink mb-2">Maintenance pro &amp; particuliers</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Suivi régulier, contrôle des installations et petits travaux électriques du quotidien.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="devis" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 reveal">
+        <h2 class="font-display font-extrabold text-3xl text-ink">Contacter COSERVICE ROZIERES</h2>
+        <p class="text-slate-600 mt-2">Téléphone direct : <a href="tel:0680060324" class="font-bold text-brand">06 80 06 03 24</a></p>
+      </div>
+      <div id="form-success" class="hidden mb-6 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm">
+        <strong>Merci !</strong> Votre message a bien été simulé. COSERVICE ROZIERES vous rappellera rapidement.
+      </div>
+      <form id="contact-form" class="reveal space-y-5 bg-slate-50 p-8 rounded-3xl border border-slate-200">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+          <input type="text" required placeholder="Votre nom *" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white outline-none focus:ring-2 focus:ring-sky-300" />
+          <input type="tel" required placeholder="Téléphone *" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white outline-none focus:ring-2 focus:ring-sky-300" />
+        </div>
+        <textarea rows="4" required placeholder="Décrivez votre besoin *" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white outline-none focus:ring-2 focus:ring-sky-300"></textarea>
+        <button type="submit" class="w-full sm:w-auto bg-brand hover:bg-brandHover text-white font-bold px-8 py-3.5 rounded-xl transition-all">
+          Envoyer ma demande
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-ink text-slate-300 py-8 text-center text-sm">
+    <p><strong class="text-white">COSERVICE ROZIERES</strong> — Rodez &amp; Aveyron • Tél. : <a href="tel:0680060324" class="text-sky-400 font-semibold">06 80 06 03 24</a></p>
+    <p class="text-xs text-slate-500 mt-2">© 2026 COSERVICE ROZIERES — Maquette de démonstration</p>
+  </footer>
+
+  <script>
+    const obs = new IntersectionObserver(e => e.forEach(x => x.isIntersecting && x.target.classList.add('visible')), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    document.getElementById('contact-form').addEventListener('submit', e => {
+      e.preventDefault();
+      document.getElementById('form-success').classList.remove('hidden');
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
